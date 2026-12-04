@@ -1,11 +1,11 @@
 # quote-box
 
-A tiny CLI that prints a famous quote and its author. All 1,655 quotes are embedded in the binary, so it works offline.
+`wisdom` is a tiny CLI that prints a famous quote and its author. All 1,655 quotes are embedded in the binary, so it works offline.
 
 ## Install
 
 ```sh
-go install github.com/TechieQuokka/quote-box/cmd/quote@latest
+go install github.com/TechieQuokka/quote-box/cmd/wisdom@latest
 ```
 
 Requires Go 1.27 or later.
@@ -13,9 +13,10 @@ Requires Go 1.27 or later.
 ## Usage
 
 ```sh
-quote        # random quote
-quote 100    # quote #100
-quote 2000   # numbers past the total wrap around (2000 → #345)
+wisdom             # random quote
+wisdom 100         # quote #100
+wisdom 2000        # numbers past the total wrap around (2000 → #345)
+wisdom --version   # print the version (also -v)
 ```
 
 ```

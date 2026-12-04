@@ -25,3 +25,15 @@ func TestRun(t *testing.T) {
 		t.Fatalf("stdout %q, stderr %q", out.String(), errOut.String())
 	}
 }
+
+func TestRunVersion(t *testing.T) {
+	for _, arg := range []string{"--version", "-v"} {
+		var out, errOut bytes.Buffer
+		if code := run([]string{arg}, &out, &errOut); code != 0 {
+			t.Fatalf("%s: exit code %d", arg, code)
+		}
+		if out.String() != "wisdom 1.0.0\n" {
+			t.Fatalf("%s: got %q", arg, out.String())
+		}
+	}
+}
